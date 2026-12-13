@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Ada.Numerics;
 with Ada.Numerics.Long_Elementary_Functions;
 with Rand; use Rand;

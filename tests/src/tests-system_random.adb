@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Rand_Sys;
 
 procedure Tests.System_Random is

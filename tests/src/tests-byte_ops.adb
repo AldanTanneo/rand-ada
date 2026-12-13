@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Rand_Core.Utils;
 use Rand_Core;
 

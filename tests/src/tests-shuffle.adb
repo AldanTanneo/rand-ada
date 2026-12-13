@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Rand.Sequence;
 with Ada.Text_IO;
 

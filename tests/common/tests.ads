@@ -1,3 +1,5 @@
+pragma Ignore_Pragma (Alire_Test);
+
 with GNAT.Source_Info;
 with Rand;
 

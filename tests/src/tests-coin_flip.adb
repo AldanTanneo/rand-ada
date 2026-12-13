@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Rand; use Rand;
 
 procedure Tests.Coin_Flip is
